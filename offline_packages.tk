@@ -1,0 +1,56 @@
+Step 1: Download Dependencies on a System with Internet Access
+Create a Directory for the Packages:
+
+Create a folder where you will store all the downloaded packages.
+For example: c:\Python\MaingaurdVMS\offline_packages.
+Download All Dependencies:
+
+Use the pip download command to download all the required packages and their dependencies into the folder.
+Run the following command:
+
+pip download -r requirements.txt -d offline_packages
+
+This will download all the packages listed in requirements.txt (and their dependencies) into the offline_packages folder.
+Step 2: Transfer the Packages to the Offline System
+Copy the offline_packages folder to the system without internet access using a USB drive or any other method.
+Step 3: Install the Packages Offline
+Install the Packages from the Local Directory:
+On the offline system, navigate to the directory containing the offline_packages folder.
+Run the following command to install the packages
+
+pip install --no-index --find-links=offline_packages -r requirements.txt
+
+Explanation:
+--no-index: Prevents pip from trying to connect to PyPI.
+--find-links=offline_packages: Tells pip to look for packages in the offline_packages folder.
+Step 4: Verify the Installation
+After installation, verify that all the required packages are installed by running:
+
+pip list
+
+This will display all the installed packages and their versions.
+
+Additional Notes:
+Ensure Compatibility:
+
+Make sure the Python version on the offline system matches the version used to download the packages.
+For example, if you downloaded the packages using Python 3.9, the offline system should also have Python 3.9 installed.
+Include Platform-Specific Packages:
+
+If your project uses platform-specific packages (e.g., Windows-only or Linux-only), ensure you download the correct versions for the target system.
+Keep the requirements.txt File:
+
+Always keep the requirements.txt file with the offline_packages folder for easy installation.
+Example Workflow:
+1. On a system with internet access:
+
+mkdir offline_packages
+pip download -r requirements.txt -d offline_packages
+
+2. Transfer the offline_packages folder and requirements.txt to the offline system.
+3. On the offline system:
+
+pip install --no-index --find-links=offline_packages -r requirements.txt
+
+
+

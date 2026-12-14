@@ -1,0 +1,6 @@
+{"camid": "TMTS ENTERY", "date": "2026-10-02T17:34:00.000Z", "plate": "YQ6314U"}
+{"camid": "TMTS ENTERY", "date": "2026-10-02T17:34:00.000Z", "plate": "YQ6314U", "image": "test", "plate_image": "test"}
+{"camid": "TMTS ENTERY", "date": "2026-10-02T17:34:00.000Z", "plate": "YQ6314U", "image": "test", "plate_image": "test"}
+{"camid": "TMTS EXIT", "date": "2026-10-02T17:44:00.000Z", "plate": "YQ6314U", "image": "test", "plate_image": "test"}
+{"camid": "TMTS EXIT", "date": "2026-10-02T17:44:00.000Z", "plate": "YQ6314U", "image": "test", "plate_image": "test"}
+{"camid": "TMTS EXIT", "date": "2026-10-02T17:44:00.000Z", "plate": "YQ6314U", "image": "test", "plate_image": "test"}

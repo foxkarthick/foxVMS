@@ -1,0 +1,157 @@
+# Packaging Options for MaingaurdVMS
+
+## Option 1: Package as a Python Installable Project
+
+### 1. Organize Your Project Structure
+Ensure your project has a proper structure:
+
+MaingaurdVMS/ ├── MaingaurdVMS/ │ ├── init.py │ ├── auth.py │ ├── views.py │ ├── models.py │ ├── templates/ │ ├── static/ │ └── other_files.py ├── LICENSE ├── README.md ├── requirements.txt ├── setup.py └── main.py
+
+### 2. Create a `requirements.txt` File
+List all dependencies:
+```plaintext
+Flask==2.2.3
+SQLAlchemy==1.4.41
+Flask-Login==0.6.2
+Flask-WTF==1.1.1
+```
+
+### 3. Create a `setup.py` File
+Add the following content to your `setup.py` file:
+
+```python
+from setuptools import setup, find_packages
+
+setup(
+    name="MaingaurdVMS",
+    version="1.0.0",
+    author="Tamilarasan Karthick",
+    author_email="foxkarthick@foxkarthick.com",
+    description="Visitor Management System",
+    long_description=open("README.md").read(),
+    long_description_content_type="text/markdown",
+    url="https://yourwebsite.com",  # Replace with your website or repository URL
+    packages=find_packages(),
+    include_package_data=True,  # Include templates and static files
+    install_requires=open("requirements.txt").read().splitlines(),
+    classifiers=[
+        "Programming Language :: Python :: 3",
+        "License :: Proprietary",
+        "Operating System :: OS Independent",
+    ],
+    python_requires=">=3.7",
+    entry_points={
+        "console_scripts": [
+            "maingaurdvms=main:app.run",  # Entry point to run the app
+        ],
+    },
+)
+```
+4. Build the Package
+Run:
+python [setup.py](http://_vscodecontentref_/1) sdist bdist_wheel
+
+5. Install the Package
+At the client location:
+pip install dist/MaingaurdVMS-1.0.0-py3-none-any.whl
+
+
+
+Option 2: Package as a Standalone Executable
+1. Install PyInstaller
+pip install pyinstaller
+
+2. Generate the Executable
+Run:
+pyinstaller --onefile --add-data "MaingaurdVMS/templates;templates" --add-data "MaingaurdVMS/static;static" main.py
+
+3. Distribute the Executable
+The dist/ directory will contain the main.exe (Windows) or main (Linux/Mac) file. Share this file with your client.
+
+Option 3: Dockerize the Application
+1. Create a Dockerfile
+
+# Use an official Python runtime as a parent image
+FROM python:3.9-slim
+
+# Set the working directory
+WORKDIR /app
+
+# Copy the project files
+COPY . /app
+
+# Install dependencies
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Expose the port the app runs on
+EXPOSE 5000
+
+# Run the application
+CMD ["python", "main.py"]
+
+
+2. Build the Docker Image
+Run:
+docker build -t maingaurdvms .
+
+3. Run the Docker Container
+Run:
+docker run -d -p 5000:5000 maingaurdvms
+
+Notes:
+Option 1 is best if your client has Python installed.
+Option 2 is best if your client prefers a single executable file.
+Option 3 is best for deployment in a consistent environment using Docker.
+Save this file for future reference, and let me know if you need further assistance! ```
+
+
+*****************************************************
+*Important : Database switching help for the project*
+*****************************************************
+Generate one key:
+python -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())"
+
+
+Save the result as the environment variable DB_CONFIG_FERNET_KEY for the account/process that runs the app. Set it in the production host’s secret/environment-variable configuration, not in Python source code or Git. For local testing in the current PowerShell window only:
+$env:DB_CONFIG_FERNET_KEY = "paste-generated-key-here"
+
+The production process must keep using the same key after restarts. If the key is lost or changed, saved encrypted profiles cannot be decrypted.
+
+3. Prepare database server access
+For MySQL or MS SQL, make sure the server is reachable from the application host:
+
+Create the database and a dedicated app user.
+Grant that user only the permissions the application needs.
+Configure network/firewall access from the app host to the database host.
+Verify TLS settings, especially for remote connections.
+For SQLite, use an absolute database path and make sure the app process can read and write the file and its directory.
+
+4. Test and save from the tab
+Once the dependencies and encryption key are available to the app process:
+
+Restart the app so it receives the new packages and environment variable.
+Open Settings → Advanced → Database Connection as an administrator.
+Enter the connection details.
+Select Test Connection. It should report that the connection succeeded.
+Select Save Pending Profile. This encrypts the profile in the app’s instance directory.
+The pending profile is not active; the currently running app continues using the active profile.
+
+5. Migrate before activating
+Back up the current database before switching. Creating the target schema and copying existing rows are separate tasks:
+
+Flask-Migrate updates schema; it does not copy existing data from SQLite into MySQL or MS SQL.
+Copy and validate your application data using an appropriate migration/export-import process.
+Your current startup code loads the active profile only, not the pending profile. To run migrations against pending safely, add a separate deployment/CLI mechanism to select that profile, or perform the activation during a maintenance window after the target database is prepared.
+Once the target schema and data are verified, promote the pending profile to active and restart/reload all app workers.
+Do not activate an empty target database expecting your existing visitors, users, devices, and logs to appear there automatically.
+
+6. Verify after restart
+After activating the profile, verify:
+
+Startup connects to the intended database.
+Login works.
+A read and write work for representative records.
+/receive inserts a test event.
+Dashboard counts and reports show the expected existing data.
+For production, keep a recoverable backup of both the old database and the encrypted active/pending profile files.
+

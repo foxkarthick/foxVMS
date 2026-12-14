@@ -1,0 +1,865 @@
+2026-10-19 14:11:40.191569: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:11:40.203502: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:11:50.530327: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:11:50.545850: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:11:50.687747: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:11:50.731023: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:11:50.952986: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:11:50.962319: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:16:50.168383: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-19 14:16:50.176401: Running on_exit tasks
+2026-10-19 14:16:50.185895: wfastcgi.py 3.0.0 closed
+2026-10-19 14:18:05.498285: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-19 14:18:05.518637: Running on_exit tasks
+2026-10-19 14:18:05.528918: wfastcgi.py 3.0.0 closed
+2026-10-19 14:18:05.580159: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-19 14:18:05.591568: Running on_exit tasks
+2026-10-19 14:18:05.602502: wfastcgi.py 3.0.0 closed
+2026-10-19 14:19:39.675182: wfastcgi.py exiting because Website\auth.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 14:19:39.699322: Running on_exit tasks
+2026-10-19 14:19:57.715248: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:19:57.725074: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:22:57.124797: wfastcgi.py exiting because Website\auth.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 14:22:57.146965: Running on_exit tasks
+2026-10-19 14:23:57.739567: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:23:57.752558: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:24:34.210762: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:24:34.226957: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:24:34.245335: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:24:34.261046: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:24:34.309878: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:24:34.323612: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:28:23.938676: wfastcgi.py exiting because Website\auth.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 14:28:23.971390: wfastcgi.py exiting because Website\auth.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 14:28:23.971540: wfastcgi.py exiting because Website\auth.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 14:28:23.985894: Running on_exit tasks
+2026-10-19 14:28:23.988625: Running on_exit tasks
+2026-10-19 14:28:31.362751: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:28:31.373731: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:28:36.163526: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:28:36.179204: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:42:40.435362: wfastcgi.py exiting because Website\auth.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 14:42:40.458473: wfastcgi.py exiting because Website\auth.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 14:42:40.461444: Running on_exit tasks
+2026-10-19 14:42:40.471012: Running on_exit tasks
+2026-10-19 14:42:57.444781: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:42:57.452877: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:42:57.464717: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:43:45.940700: wfastcgi.py exiting because Website\auth.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 14:43:45.940863: wfastcgi.py exiting because Website\auth.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 14:43:45.957196: Running on_exit tasks
+2026-10-19 14:43:45.959517: Running on_exit tasks
+2026-10-19 14:43:57.918939: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:43:57.931972: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:43:58.053478: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:43:58.117939: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:44:03.557543: wfastcgi.py exiting because Website\auth.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 14:44:03.571302: Running on_exit tasks
+2026-10-19 14:44:03.571887: wfastcgi.py exiting because Website\auth.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 14:44:03.590626: Running on_exit tasks
+2026-10-19 14:44:57.364159: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:44:57.373277: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:44:57.384428: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:56:57.104597: wfastcgi.py exiting because Website\auth.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 14:56:57.123922: Running on_exit tasks
+2026-10-19 14:56:57.128827: wfastcgi.py exiting because Website\auth.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 14:56:57.144111: Running on_exit tasks
+2026-10-19 14:57:57.681090: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:57:57.692158: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:57:57.692187: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:58:07.772501: wfastcgi.py exiting because Website\auth.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 14:58:07.788954: Running on_exit tasks
+2026-10-19 14:58:07.793320: Running on_exit tasks
+2026-10-19 14:58:28.560691: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:58:28.574510: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:58:28.689835: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:58:28.705556: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:58:28.749435: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:58:28.772128: wfastcgi.py 3.0.0 initialized
+2026-10-19 14:58:29.843155: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 14:58:29.852423: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:03:38.467547: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-19 15:03:38.481645: Running on_exit tasks
+2026-10-19 15:03:38.495017: wfastcgi.py 3.0.0 closed
+2026-10-19 15:03:38.833002: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-19 15:03:38.848953: Running on_exit tasks
+2026-10-19 15:03:38.866643: wfastcgi.py 3.0.0 closed
+2026-10-19 15:03:39.969660: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-19 15:03:39.981695: Running on_exit tasks
+2026-10-19 15:03:39.994547: wfastcgi.py 3.0.0 closed
+2026-10-19 15:03:49.509863: wfastcgi.py exiting because Website\auth.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:03:49.523585: Running on_exit tasks
+2026-10-19 15:04:00.574396: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:04:00.589128: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:06:00.110411: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:06:00.128520: Running on_exit tasks
+2026-10-19 15:06:57.297918: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:06:57.306637: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:26:48.127204: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:26:48.145147: Running on_exit tasks
+2026-10-19 15:27:02.034529: Error occurred while reading WSGI handler:
+
+Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 791, in main
+    env, handler = read_wsgi_handler(response.physical_path)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 633, in read_wsgi_handler
+    handler = get_wsgi_handler(os.getenv("WSGI_HANDLER"))
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 600, in get_wsgi_handler
+    handler = __import__(module_name, fromlist=[name_list[0][0]])
+  File "C:\Python\MaingaurdVMS\main.py", line 3, in <module>
+    app = create_app()
+  File "C:\Python\MaingaurdVMS\Website\__init__.py", line 41, in create_app
+    from .auth import auth
+  File "C:\Python\MaingaurdVMS\Website\auth.py", line 17, in <module>
+    from Website.lpr_client import perform_lpr_request
+  File "C:\Python\MaingaurdVMS\Website\lpr_client.py", line 51
+    r3 = requests.post(final_url,
+    ^^
+IndentationError: expected an indented block after 'try' statement on line 50
+
+
+StdOut: 
+
+StdErr: 
+2026-10-19 15:27:02.052599: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 791, in main
+    env, handler = read_wsgi_handler(response.physical_path)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 633, in read_wsgi_handler
+    handler = get_wsgi_handler(os.getenv("WSGI_HANDLER"))
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 600, in get_wsgi_handler
+    handler = __import__(module_name, fromlist=[name_list[0][0]])
+  File "C:\Python\MaingaurdVMS\main.py", line 3, in <module>
+    app = create_app()
+  File "C:\Python\MaingaurdVMS\Website\__init__.py", line 41, in create_app
+    from .auth import auth
+  File "C:\Python\MaingaurdVMS\Website\auth.py", line 17, in <module>
+    from Website.lpr_client import perform_lpr_request
+  File "C:\Python\MaingaurdVMS\Website\lpr_client.py", line 51
+    r3 = requests.post(final_url,
+    ^^
+IndentationError: expected an indented block after 'try' statement on line 50
+2026-10-19 15:27:02.069764: Running on_exit tasks
+2026-10-19 15:27:02.085236: wfastcgi.py 3.0.0 closed
+2026-10-19 15:27:59.579368: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:27:59.594661: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:28:54.220658: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:28:54.238481: Running on_exit tasks
+2026-10-19 15:29:00.368840: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:29:00.381537: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:29:04.434825: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:29:04.451969: Running on_exit tasks
+2026-10-19 15:29:57.371106: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:29:57.383567: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:30:36.262698: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:30:36.287861: Running on_exit tasks
+2026-10-19 15:30:59.579128: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:30:59.589442: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:31:03.647575: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:31:03.664749: Running on_exit tasks
+2026-10-19 15:31:57.074831: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:31:57.084622: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:32:37.429716: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:32:37.478145: Running on_exit tasks
+2026-10-19 15:32:58.866532: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:32:58.877332: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:33:02.585908: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:33:02.602561: Running on_exit tasks
+2026-10-19 15:33:57.432011: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:33:57.442832: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:35:16.105444: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:35:16.128206: Running on_exit tasks
+2026-10-19 15:35:57.659703: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:35:57.673036: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:36:01.846612: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:36:01.879827: Running on_exit tasks
+2026-10-19 15:36:57.548706: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:36:57.560451: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:37:26.579512: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:37:26.596704: Running on_exit tasks
+2026-10-19 15:37:58.265105: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:37:58.278172: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:38:30.345568: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:38:30.364849: Running on_exit tasks
+2026-10-19 15:38:58.329056: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:38:58.344918: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:39:23.885056: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:39:23.911629: Running on_exit tasks
+2026-10-19 15:39:59.802501: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:39:59.812308: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:49:43.756595: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:49:43.778122: Running on_exit tasks
+2026-10-19 15:49:59.618484: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:49:59.627525: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:52:04.724014: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:52:04.741548: Running on_exit tasks
+2026-10-19 15:52:57.965801: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:52:57.975393: wfastcgi.py 3.0.0 initialized
+2026-10-19 15:53:49.218568: wfastcgi.py exiting because Website\lpr_client.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 15:53:49.234223: Running on_exit tasks
+2026-10-19 15:53:59.288120: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 15:53:59.298011: wfastcgi.py 3.0.0 initialized
+2026-10-19 16:10:32.820010: wfastcgi.py exiting because Website\logging_utils.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 16:10:32.836989: Running on_exit tasks
+2026-10-19 16:10:48.965127: Error occurred while reading WSGI handler:
+
+Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 791, in main
+    env, handler = read_wsgi_handler(response.physical_path)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 633, in read_wsgi_handler
+    handler = get_wsgi_handler(os.getenv("WSGI_HANDLER"))
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 600, in get_wsgi_handler
+    handler = __import__(module_name, fromlist=[name_list[0][0]])
+  File "C:\Python\MaingaurdVMS\main.py", line 3, in <module>
+    app = create_app()
+  File "C:\Python\MaingaurdVMS\Website\__init__.py", line 41, in create_app
+    from .auth import auth
+  File "C:\Python\MaingaurdVMS\Website\auth.py", line 17, in <module>
+    from Website.lpr_client import perform_lpr_request
+  File "C:\Python\MaingaurdVMS\Website\lpr_client.py", line 7, in <module>
+    from .logging_utils import append_log
+  File "C:\Python\MaingaurdVMS\Website\logging_utils.py", line 18
+    if Path(file_name).name != file_name:
+    ^^
+IndentationError: expected an indented block after 'try' statement on line 17
+
+
+StdOut: 
+
+StdErr: 
+2026-10-19 16:10:48.980183: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 791, in main
+    env, handler = read_wsgi_handler(response.physical_path)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 633, in read_wsgi_handler
+    handler = get_wsgi_handler(os.getenv("WSGI_HANDLER"))
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 600, in get_wsgi_handler
+    handler = __import__(module_name, fromlist=[name_list[0][0]])
+  File "C:\Python\MaingaurdVMS\main.py", line 3, in <module>
+    app = create_app()
+  File "C:\Python\MaingaurdVMS\Website\__init__.py", line 41, in create_app
+    from .auth import auth
+  File "C:\Python\MaingaurdVMS\Website\auth.py", line 17, in <module>
+    from Website.lpr_client import perform_lpr_request
+  File "C:\Python\MaingaurdVMS\Website\lpr_client.py", line 7, in <module>
+    from .logging_utils import append_log
+  File "C:\Python\MaingaurdVMS\Website\logging_utils.py", line 18
+    if Path(file_name).name != file_name:
+    ^^
+IndentationError: expected an indented block after 'try' statement on line 17
+2026-10-19 16:10:48.992153: Running on_exit tasks
+2026-10-19 16:10:49.001561: wfastcgi.py 3.0.0 closed
+2026-10-19 16:11:06.707394: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 16:11:06.723971: wfastcgi.py 3.0.0 initialized
+2026-10-19 16:11:16.129740: wfastcgi.py exiting because Website\logging_utils.py has changed, matching .*((\.py)|(\.config))$
+2026-10-19 16:11:16.148120: Running on_exit tasks
+2026-10-19 16:11:42.443664: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 16:11:42.455475: wfastcgi.py 3.0.0 initialized
+2026-10-19 16:24:46.361343: wfastcgi.py exiting because web.config has changed, matching .*((\.py)|(\.config))$
+2026-10-19 16:24:46.384743: Running on_exit tasks
+2026-10-19 16:24:58.447394: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-19 16:24:58.462930: wfastcgi.py 3.0.0 initialized
+2026-10-23 10:34:12.016063: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-23 10:34:12.040218: Running on_exit tasks
+2026-10-23 10:34:12.083572: wfastcgi.py 3.0.0 closed
+2026-10-23 10:34:55.145216: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-23 10:34:55.187266: wfastcgi.py 3.0.0 initialized
+2026-10-23 10:35:07.236739: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-23 10:35:07.317206: wfastcgi.py 3.0.0 initialized
+2026-10-23 10:35:07.754855: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-23 10:35:07.823276: wfastcgi.py 3.0.0 initialized
+2026-10-23 10:35:08.824370: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-23 10:35:08.968393: wfastcgi.py 3.0.0 initialized
+2026-10-23 10:40:10.480110: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-23 10:40:10.494225: Running on_exit tasks
+2026-10-23 10:40:10.507617: wfastcgi.py 3.0.0 closed
+2026-10-23 10:40:10.567734: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-23 10:40:10.582361: Running on_exit tasks
+2026-10-23 10:40:10.595879: wfastcgi.py 3.0.0 closed
+2026-10-23 10:40:22.499756: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-23 10:40:22.516453: Running on_exit tasks
+2026-10-23 10:40:22.530972: wfastcgi.py 3.0.0 closed
+2026-10-23 11:59:52.788051: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-23 11:59:52.806352: Running on_exit tasks
+2026-10-23 11:59:52.826289: wfastcgi.py 3.0.0 closed
+2026-10-23 12:00:01.902087: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-23 12:00:01.912492: wfastcgi.py 3.0.0 initialized
+2026-10-23 13:39:52.595341: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-23 13:39:52.612374: Running on_exit tasks
+2026-10-23 13:39:52.633700: wfastcgi.py 3.0.0 closed
+2026-10-23 13:39:57.408604: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-23 13:39:57.426504: wfastcgi.py 3.0.0 initialized
+2026-10-23 15:19:52.539861: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-23 15:19:52.551221: Running on_exit tasks
+2026-10-23 15:19:52.563635: wfastcgi.py 3.0.0 closed
+2026-10-23 15:19:56.312385: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-23 15:19:56.330572: wfastcgi.py 3.0.0 initialized
+2026-10-23 16:59:52.657549: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-23 16:59:52.673965: Running on_exit tasks
+2026-10-23 16:59:52.688899: wfastcgi.py 3.0.0 closed
+2026-10-23 17:00:04.778236: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-23 17:00:04.788022: wfastcgi.py 3.0.0 initialized
+2026-10-23 17:57:02.629517: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-23 17:57:02.652634: Running on_exit tasks
+2026-10-23 17:57:02.684144: wfastcgi.py 3.0.0 closed
+2026-10-23 18:18:55.742954: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-23 18:18:55.756834: wfastcgi.py 3.0.0 initialized
+2026-10-27 10:55:59.782194: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-27 10:55:59.796573: Running on_exit tasks
+2026-10-27 10:55:59.810330: wfastcgi.py 3.0.0 closed
+2026-10-27 16:43:38.171582: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-27 16:43:38.198257: wfastcgi.py 3.0.0 initialized
+2026-10-27 16:43:44.223331: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-27 16:43:44.254136: wfastcgi.py 3.0.0 initialized
+2026-10-27 16:49:17.674090: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-27 16:49:17.689829: Running on_exit tasks
+2026-10-27 16:49:17.699459: wfastcgi.py 3.0.0 closed
+2026-10-29 11:34:03.823393: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-29 11:34:03.835508: Running on_exit tasks
+2026-10-29 11:34:03.847073: wfastcgi.py 3.0.0 closed
+2026-10-29 15:48:29.410702: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-29 15:48:29.425821: wfastcgi.py 3.0.0 initialized
+2026-10-29 15:48:32.822854: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-29 15:48:32.838602: wfastcgi.py 3.0.0 initialized
+2026-10-29 15:48:33.566170: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-29 15:48:33.579699: wfastcgi.py 3.0.0 initialized
+2026-10-29 15:54:06.159330: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-29 15:54:06.173075: Running on_exit tasks
+2026-10-29 15:54:06.187653: wfastcgi.py 3.0.0 closed
+2026-10-29 15:57:48.922668: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-29 15:57:48.930612: Running on_exit tasks
+2026-10-29 15:57:48.940133: wfastcgi.py 3.0.0 closed
+2026-10-29 16:03:56.585401: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-29 16:03:56.593481: wfastcgi.py 3.0.0 initialized
+2026-10-29 16:08:54.621187: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-29 16:08:54.629080: Running on_exit tasks
+2026-10-29 16:08:54.637790: wfastcgi.py 3.0.0 closed
+2026-10-29 16:11:51.617067: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-29 16:11:51.626243: wfastcgi.py 3.0.0 initialized
+2026-10-29 16:56:19.143967: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-29 16:56:19.154681: Running on_exit tasks
+2026-10-29 16:56:19.162967: wfastcgi.py 3.0.0 closed
+2026-10-29 16:56:56.010510: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-29 16:56:56.019496: wfastcgi.py 3.0.0 initialized
+2026-10-29 17:14:14.113892: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-29 17:14:14.124220: Running on_exit tasks
+2026-10-29 17:14:14.131424: wfastcgi.py 3.0.0 closed
+2026-10-29 17:15:51.523105: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-29 17:15:51.533574: wfastcgi.py 3.0.0 initialized
+2026-10-29 17:21:19.093166: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-29 17:21:19.103420: Running on_exit tasks
+2026-10-29 17:21:19.115144: wfastcgi.py 3.0.0 closed
+2026-10-29 17:21:54.224360: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-29 17:21:54.233755: wfastcgi.py 3.0.0 initialized
+2026-10-29 17:25:33.868801: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-29 17:25:33.883861: wfastcgi.py 3.0.0 initialized
+iles in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-29 17:25:33.899120: wfastcgi.py 3.0.0 initialized
+2026-10-29 17:25:33.942077: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-29 17:25:33.960693: wfastcgi.py 3.0.0 initialized
+2026-10-29 17:30:34.083184: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-29 17:30:34.091866: Running on_exit tasks
+2026-10-29 17:30:34.099464: wfastcgi.py 3.0.0 closed
+2026-10-29 17:30:59.138638: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-29 17:30:59.149021: Running on_exit tasks
+2026-10-29 17:30:59.158036: wfastcgi.py 3.0.0 closed
+2026-10-29 17:32:26.739559: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-29 17:32:26.747132: Running on_exit tasks
+2026-10-29 17:32:26.756103: wfastcgi.py 3.0.0 closed
+2026-10-29 17:32:26.772508: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-29 17:32:26.784201: Running on_exit tasks
+2026-10-29 17:32:26.795711: wfastcgi.py 3.0.0 closed
+2026-10-29 17:32:29.970999: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-29 17:32:29.978925: Running on_exit tasks
+2026-10-29 17:32:29.987278: wfastcgi.py 3.0.0 closed
+2026-10-29 18:11:49.113372: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-29 18:11:49.138859: Running on_exit tasks
+2026-10-29 18:11:49.154662: wfastcgi.py 3.0.0 closed
+2026-10-29 18:11:55.062143: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-10-29 18:11:55.071707: wfastcgi.py 3.0.0 initialized
+2026-10-29 18:28:09.121778: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-10-29 18:28:09.135060: Running on_exit tasks
+2026-10-29 18:28:09.145681: wfastcgi.py 3.0.0 closed
+2026-11-10 10:47:28.193016: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-10 10:47:28.203304: wfastcgi.py 3.0.0 initialized
+2026-11-10 10:47:39.495589: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-10 10:47:39.512228: wfastcgi.py 3.0.0 initialized
+2026-11-10 10:52:59.019144: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-10 10:52:59.034488: Running on_exit tasks
+2026-11-10 10:52:59.050239: wfastcgi.py 3.0.0 closed
+2026-11-10 11:17:52.810111: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-10 11:17:52.820892: Running on_exit tasks
+2026-11-10 11:17:52.830006: wfastcgi.py 3.0.0 closed
+2026-11-10 11:23:27.463904: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-10 11:23:27.472896: wfastcgi.py 3.0.0 initialized
+2026-11-10 12:13:59.388329: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-10 12:13:59.395387: Running on_exit tasks
+2026-11-10 12:13:59.404943: wfastcgi.py 3.0.0 closed
+2026-11-10 14:04:51.592792: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-10 14:04:51.602316: wfastcgi.py 3.0.0 initialized
+2026-11-10 14:04:54.673475: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-10 14:04:54.682110: wfastcgi.py 3.0.0 initialized
+2026-11-10 14:10:00.913927: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-10 14:10:00.924223: Running on_exit tasks
+2026-11-10 14:10:00.931775: wfastcgi.py 3.0.0 closed
+2026-11-10 14:10:06.699574: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-10 14:10:06.709429: Running on_exit tasks
+2026-11-10 14:10:06.720659: wfastcgi.py 3.0.0 closed
+2026-11-10 14:18:12.563454: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-10 14:18:12.576547: wfastcgi.py 3.0.0 initialized
+2026-11-10 15:26:02.291586: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-10 15:26:02.308794: Running on_exit tasks
+2026-11-10 15:26:02.319180: wfastcgi.py 3.0.0 closed
+2026-11-10 15:27:05.079922: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-10 15:27:05.086756: wfastcgi.py 3.0.0 initialized
+2026-11-10 17:06:02.296183: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-10 17:06:02.303995: Running on_exit tasks
+2026-11-10 17:06:02.312627: wfastcgi.py 3.0.0 closed
+2026-11-10 17:07:08.281083: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-10 17:07:08.287967: wfastcgi.py 3.0.0 initialized
+2026-11-10 18:46:02.389331: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-10 18:46:02.401544: Running on_exit tasks
+2026-11-10 18:46:02.410902: wfastcgi.py 3.0.0 closed
+2026-11-10 18:47:06.747108: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-10 18:47:06.756226: wfastcgi.py 3.0.0 initialized
+2026-11-12 11:14:10.347676: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-12 11:14:10.361364: Running on_exit tasks
+2026-11-12 11:14:10.373744: wfastcgi.py 3.0.0 closed
+2026-11-13 14:37:54.441286: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-13 14:37:54.454859: wfastcgi.py 3.0.0 initialized
+2026-11-16 12:40:46.489319: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-16 12:40:46.503487: Running on_exit tasks
+2026-11-16 12:40:46.515355: wfastcgi.py 3.0.0 closed
+2026-11-16 12:45:15.023165: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-16 12:45:15.035703: wfastcgi.py 3.0.0 initialized
+2026-11-16 14:14:58.200027: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-16 14:14:58.208432: Running on_exit tasks
+2026-11-16 14:14:58.217001: wfastcgi.py 3.0.0 closed
+2026-11-16 14:16:06.064280: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-16 14:16:06.071330: wfastcgi.py 3.0.0 initialized
+2026-11-16 15:39:58.273105: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-16 15:39:58.282949: Running on_exit tasks
+2026-11-16 15:39:58.291147: wfastcgi.py 3.0.0 closed
+2026-11-16 15:41:01.362593: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-16 15:41:01.377789: wfastcgi.py 3.0.0 initialized
+2026-11-16 17:19:58.307841: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-16 17:19:58.320144: Running on_exit tasks
+2026-11-16 17:19:58.328695: wfastcgi.py 3.0.0 closed
+2026-11-16 17:21:00.907234: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-16 17:21:00.915170: wfastcgi.py 3.0.0 initialized
+2026-11-17 13:56:18.779600: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-17 13:56:18.791601: Running on_exit tasks
+2026-11-17 13:56:18.804924: wfastcgi.py 3.0.0 closed
+2026-11-18 10:41:22.966525: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-18 10:41:22.975331: wfastcgi.py 3.0.0 initialized
+2026-11-18 10:41:25.847331: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-18 10:41:25.860308: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-18 10:41:25.869064: wfastcgi.py 3.0.0 initialized
+2026-11-18 10:46:38.121058: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-18 10:46:38.130119: Running on_exit tasks
+2026-11-18 10:46:38.139241: wfastcgi.py 3.0.0 closed
+2026-11-18 10:46:58.308911: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-18 10:46:58.319822: Running on_exit tasks
+2026-11-18 10:46:58.326920: wfastcgi.py 3.0.0 closed
+2026-11-18 12:05:55.331072: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-18 12:05:55.346755: Running on_exit tasks
+2026-11-18 12:05:55.364128: wfastcgi.py 3.0.0 closed
+2026-11-18 12:06:58.641438: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-18 12:06:58.650182: wfastcgi.py 3.0.0 initialized
+2026-11-18 13:45:55.246744: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-18 13:45:55.262810: Running on_exit tasks
+2026-11-18 13:45:55.274942: wfastcgi.py 3.0.0 closed
+2026-11-18 13:46:57.669427: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-18 13:46:57.676866: wfastcgi.py 3.0.0 initialized
+2026-11-18 14:35:42.431315: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-18 14:35:42.453334: Running on_exit tasks
+2026-11-18 14:35:42.469510: wfastcgi.py 3.0.0 closed
+2026-11-18 14:35:46.164859: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-18 14:35:46.172900: wfastcgi.py 3.0.0 initialized
+2026-11-18 15:21:55.321350: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-18 15:21:55.334983: Running on_exit tasks
+2026-11-18 15:21:55.347375: wfastcgi.py 3.0.0 closed
+2026-11-18 15:22:58.016030: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-18 15:22:58.026185: wfastcgi.py 3.0.0 initialized
+2026-11-18 16:46:55.303847: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-18 16:46:55.318138: Running on_exit tasks
+2026-11-18 16:46:55.331962: wfastcgi.py 3.0.0 closed
+2026-11-18 16:46:59.261023: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-18 16:46:59.270285: wfastcgi.py 3.0.0 initialized
+2026-11-18 17:16:06.139745: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-18 17:16:06.161000: Running on_exit tasks
+2026-11-18 17:16:06.170441: wfastcgi.py 3.0.0 closed
+2026-11-23 14:15:29.439304: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-23 14:15:29.448287: wfastcgi.py 3.0.0 initialized
+2026-11-23 14:15:32.681683: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-23 14:15:32.699563: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-23 14:15:32.715331: wfastcgi.py 3.0.0 initialized
+2026-11-23 14:20:33.773804: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-23 14:20:33.783709: Running on_exit tasks
+2026-11-23 14:20:33.790760: wfastcgi.py 3.0.0 closed
+2026-11-23 14:20:44.626074: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-23 14:20:44.635483: Running on_exit tasks
+2026-11-23 14:20:44.644700: wfastcgi.py 3.0.0 closed
+2026-11-23 15:38:53.997583: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-23 15:38:54.008110: Running on_exit tasks
+2026-11-23 15:38:54.015482: wfastcgi.py 3.0.0 closed
+2026-11-23 15:39:57.114130: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-23 15:39:57.121732: wfastcgi.py 3.0.0 initialized
+2026-11-23 16:46:54.060274: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-23 16:46:54.071325: Running on_exit tasks
+2026-11-23 16:46:54.082461: wfastcgi.py 3.0.0 closed
+2026-11-23 16:48:01.283773: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-23 16:48:01.290876: wfastcgi.py 3.0.0 initialized
+2026-11-23 18:10:26.004297: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-23 18:10:26.026327: Running on_exit tasks
+2026-11-23 18:10:26.040043: wfastcgi.py 3.0.0 closed
+2026-11-23 18:10:39.469537: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-11-23 18:10:39.483981: wfastcgi.py 3.0.0 initialized
+2026-11-30 11:24:01.402876: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-11-30 11:24:01.413837: Running on_exit tasks
+2026-11-30 11:24:01.425203: wfastcgi.py 3.0.0 closed
+2026-12-09 14:45:04.354023: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-12-09 14:45:04.366354: wfastcgi.py 3.0.0 initialized
+2026-12-09 14:45:07.778781: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-12-09 14:45:07.789883: wfastcgi.py 3.0.0 initialized
+2026-12-09 14:50:09.786987: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-12-09 14:50:09.799320: Running on_exit tasks
+2026-12-09 14:50:09.812291: wfastcgi.py 3.0.0 closed
+2026-12-09 14:50:19.646378: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-12-09 14:50:19.662376: Running on_exit tasks
+2026-12-09 14:50:19.671947: wfastcgi.py 3.0.0 closed
+2026-12-14 10:56:27.181467: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-12-14 10:56:27.210594: Running on_exit tasks
+2026-12-14 10:56:27.234148: wfastcgi.py 3.0.0 closed
+2026-12-14 15:18:19.482956: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-12-14 15:18:19.497625: wfastcgi.py 3.0.0 initialized
+2026-12-14 15:18:23.570409: wfastcgi.py will restart when files in C:\Python\MaingaurdVMS\ are changed: .*((\.py)|(\.config))$
+2026-12-14 15:18:23.588098: wfastcgi.py 3.0.0 initialized
+2026-12-14 15:23:31.357708: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-12-14 15:23:31.367503: Running on_exit tasks
+2026-12-14 15:23:31.376742: wfastcgi.py 3.0.0 closed
+2026-12-14 15:23:34.619967: Unhandled exception in wfastcgi.py: Traceback (most recent call last):
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 774, in main
+    record = read_fastcgi_record(fcgi_stream)
+  File "c:\Python\MaingaurdVMS\.venv\Lib\site-packages\wfastcgi.py", line 158, in read_fastcgi_record
+    data = stream.read(8)     # read record
+OSError: [Errno 22] Invalid argument
+2026-12-14 15:23:34.627974: Running on_exit tasks
+2026-12-14 15:23:34.637271: wfastcgi.py 3.0.0 closed

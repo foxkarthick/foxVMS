@@ -1,0 +1,127 @@
+When you build your Python package using setup.py (Option 1), the package itself does not include the dependencies (like Flask, SQLAlchemy, etc.) in the built package. Instead, it specifies the dependencies in the install_requires section of setup.py or in the requirements.txt file. When the package is installed on the client machine, pip will automatically download and install the required dependencies from PyPI.
+How Dependencies Are Handled in Each Option:
+Option 1: Python Installable Package
+Dependencies are not bundled in the package itself.
+The install_requires section in setup.py lists the dependencies.
+When the client installs the package using pip install, it will automatically download and install the dependencies from PyPI.
+Example:
+If your setup.py contains:
+install_requires=[
+    "Flask==2.2.3",
+    "SQLAlchemy==1.4.41",
+    "Flask-Login==0.6.2",
+    "Flask-WTF==1.1.1",
+]
+When the client runs:
+pip install dist/MaingaurdVMS-1.0.0-py3-none-any.whl
+
+pip will:
+
+Install your package.
+Automatically download and install Flask, SQLAlchemy, and other dependencies from PyPI.
+Option 2: Standalone Executable
+Dependencies are bundled into the executable file.
+When you use PyInstaller, it analyzes your code and includes all the required dependencies (like Flask, SQLAlchemy, etc.) in the final executable.
+The client does not need to install Python or any dependencies separately.
+Example:
+When you run:
+pyinstaller --onefile --add-data "MaingaurdVMS/templates;templates" --add-data "MaingaurdVMS/static;static" main.py
+PyInstaller will:
+
+Bundle your Python code.
+Include all dependencies (like Flask, SQLAlchemy, etc.).
+Create a single executable file (e.g., main.exe on Windows).
+The client only needs to run the executable file, and everything will work out of the box.
+
+
+Option 3: Docker
+Dependencies are installed inside the Docker container.
+The Dockerfile specifies how to install dependencies using pip install -r requirements.txt.
+The client only needs Docker installed on their system to run the container.
+Example:
+When you build the Docker image:
+
+Docker will:
+
+Copy your project files into the container.
+Install all dependencies (like Flask, SQLAlchemy, etc.) inside the container using:
+When the client runs the container:
+
+The application will run with all dependencies pre-installed inside the container.
+
+Summary of Dependency Handling:
+Option	Dependencies Included?	Client Requirements
+Python Package	No	Python installed, dependencies auto-installed via pip.
+Standalone Executable	Yes	No Python or dependencies required.
+Docker	Yes	Docker installed.
+Which Option to Choose?
+If your client has Python installed: Use Option 1 (Python Installable Package).
+If your client does not have Python installed: Use Option 2 (Standalone Executable).
+If you want a consistent runtime environment: Use Option 3 (Docker).
+Let me know if you need help with any specific option!
+
+docker build -t maingaurdvms .
+
+Docker will:
+
+Copy your project files into the container.
+Install all dependencies (like Flask, SQLAlchemy, etc.) inside the container using:
+RUN pip install --no-cache-dir -r requirements.txt
+When the client runs the container:
+
+docker run -d -p 5000:5000 maingaurdvms
+
+The application will run with all dependencies pre-installed inside the container.
+
+Summary of Dependency Handling:
+
+Option	                Dependencies Included?	    Client Requirements
+Python Package	        No	                        Python installed, dependencies auto-installed via pip.
+Standalone Executable	Yes	                        No Python or dependencies required.
+Docker	                Yes	                        Docker installed.
+
+Which Option to Choose?
+If your client has Python installed: Use Option 1 (Python Installable Package).
+If your client does not have Python installed: Use Option 2 (Standalone Executable).
+If you want a consistent runtime environment: Use Option 3 (Docker).
+Let me know if you need help with any specific option!
+
+
+******************
+WFastCGI
+******************
+wfastcgi.py provides a bridge between IIS and Python using WSGI and FastCGI, similar to what mod_python provides for Apache HTTP Server.
+
+It can be used with any Python web application or framework that supports WSGI, and provides an efficient way to handle requests and process pools through IIS.
+
+Installation
+Downloading Package
+To install via the Python Package Index (PyPI), type:
+
+pip install wfastcgi
+Installing IIS and FastCGI
+See the IIS Installation page for information about installing IIS on your version of Windows.
+
+The Application Development/CGI package is required for use with wfastcgi.
+
+Enabling wfastcgi
+Once wfastcgi and IIS are installed, run wfastcgi-enable as an administrator to enable wfastcgi in the IIS configuration. This will configure a CGI application that can then be specified as a route handler.
+
+wfastcgi-enable
+To disable wfastcgi before uninstalling, run wfastcgi-disable.
+
+wfastcgi-disable
+pip uninstall wfastcgi
+Note: uninstalling wfastcgi does not automatically unregister the CGI application.
+
+If the first argument passed to wfastcgi-enable or wfastcgi-disable is a valid file, the entire command line is used to register or unregister the CGI handler.
+
+For example, the following command will enable wfastcgi with IIS Express and a specific host configuration:
+
+wfastcgi-enable "C:\Program Files (x86)\IIS Express\appcmd.exe"
+    /apphostconfig:C:\Path\To\applicationhost.config
+You can disable wfastcgi in the same configuration file using wfastcgi-disable with the same options:
+
+wfastcgi-disable "C:\Program Files (x86)\IIS Express\appcmd.exe"
+    /apphostconfig:C:\Path\To\applicationhost.config
+****************************************************************************

@@ -1,0 +1,34 @@
+# This is a sample requirements file for a Flask application
+# It includes common libraries used in Flask applications
+
+# Flask framework and extensions
+Flask==2.2.3
+Flask-Login==0.6.2
+Flask-WTF==1.1.1
+Flask-SQLAlchemy==2.5.1
+Flask-Migrate==4.0.4
+
+# SQLAlchemy for database ORM
+SQLAlchemy==1.4.41
+
+# Pandas for data manipulation
+pandas==1.5.3
+
+# Openpyxl for Excel file handling
+openpyxl==3.1.2
+
+# Additional dependencies (if needed)
+Werkzeug==2.2.3
+Jinja2==3.1.2
+itsdangerous==2.1.2
+
+#convert UTC to local time
+pytz==2023.3
+
+#WFastCGI for bridge between IIS and Python
+wfastcgi
+
+requests
+cryptography
+PyMySQL
+pyodbc
